@@ -1,0 +1,4 @@
+﻿code,name,score,score_raw,score_worst,score_robust,gap,vol_ratio,amount_wan,turnover,float_cap,weibi,speed,amt_ratio,amt_pct,price,source,sentiment_state,sentiment_temp,zone,s_jjzf,s_jje,s_noe,s_vol_ratio,s_turnover_fit,s_float_cap,s_activeness,s_momentum
+603915,国茂股份,53.45,66.86,33.33,53.45,3.57,5.58,37637.0,3.59,102.43,5.66,0.26,367.4,33.3,15.6,EM,健康,52.7,,85.1,33.3,44.7,65.4,100.0,97.1,82.4,48.0
+600114,东睦股份,52.11,61.9,37.43,52.11,2.19,3.62,71084.3,5.35,134.36,8.42,0.09,529.1,66.7,21.59,EM,,,,63.0,66.7,48.6,37.4,100.0,58.8,79.3,46.0
+301583,托伦斯,37.86,63.11,0.0,37.86,2.67,3.95,123594.5,33.67,38.92,24.68,0.0,3175.6,100.0,126.23,EM,,,,70.7,70.0,63.8,42.1,74.0,100.0,0.0,52.3
