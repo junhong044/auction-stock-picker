@@ -1,0 +1,4 @@
+﻿code,name,score,score_raw,score_worst,score_robust,gap,vol_ratio,amount_wan,turnover,float_cap,weibi,speed,amt_ratio,amt_pct,price,source,sentiment_state,sentiment_temp,zone,s_jjzf,s_jje,s_noe,s_vol_ratio,s_turnover_fit,s_float_cap,s_activeness,s_momentum
+300662,科锐国际,37.96,62.57,17.79,44.66,2.96,4.31,34106.4,7.62,42.12,6.13,-0.79,809.7,66.7,21.45,EM,退潮,2.9,,75.4,66.7,37.3,47.3,100,100.0,17.8,27.3
+300766,每日互动,35.27,69.15,0.0,41.49,3.32,7.12,137099.2,17.21,82.96,5.82,-0.34,1652.6,100.0,23.18,EM,,,,81.1,70.0,36.9,87.4,100,100.0,0.0,36.1
+600702,舍得酒业,32.57,55.51,12.54,38.32,3.95,3.73,78410.8,6.77,112.1,-4.22,-0.09,699.5,33.3,33.77,EM,,,,91.2,33.3,12.5,39.0,100,85.5,54.5,36.1
